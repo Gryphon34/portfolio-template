@@ -39,7 +39,7 @@
   "links": {
     "github": "https://github.com/KooHoo-Dev/3rd-TeamProject-KM",
     "video": "https://youtu.be/EDO_ncrxliU",
-    "extra": []
+    "extra": [{"label": "PDF 문서", "url": "https://gryphon34.github.io/portfolio-template/pdf/1-yggdrasil.pdf"}]
   },
   "intent": {
     "text": "부루마블 같은 보드게임에서 승부가 주사위 운만으로 결정되는 것이 아쉬워, 플레이어의 손이 승부에 개입하는 실시간 대전을 보드게임에 붙이자는 아이디어를 냈습니다. 야차에서는 짧고 단순한 조작과, 마감 안에 장비 10종을 완성하는 것에 집중했습니다.",
